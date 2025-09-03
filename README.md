@@ -37,7 +37,7 @@ This project is part of my hands-on activity in the Google Data Analytics Certif
 - **Total applications (whole year):** 32,596  
 - **Peak month:** July (3,138)  
 - **Slowest month:** February (2,312)  
-- **Average applications per month:** 2716  
+- **Average applications per month:** 2,716  
 
 ## ✅ Outcomes  
 
@@ -50,3 +50,4 @@ This project demonstrates:
 ## 🔗 About This Project  
 
 This is a self-guided project from the Google Data Analytics Certificate course, developed to strengthen foundational skills in spreadsheet analysis, data summarization, and real-world problem solving.  
+
